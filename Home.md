@@ -1,7 +1,15 @@
 Welcome to the Krutika_Joshi wiki!
 
-My name is **Krutika Joshi**. I am specializing in Bioinformatics and Computational Biology and minoring in Computer Science. I am in my fourth year of study. My email address is **krutikadilip.joshi@mail.utoronto.ca**. 
+# About me
+Hello! I'm Krutika, a fourth-year undergraduate student specializing in Bioinformatics and Computational Biology with a minor in Computer Science. Currently, I am working on a project in the Borotikar Lab. The project focus lies in developing an model that simulates the progression of Osteoarthritis through the application of Agent-Based modeling in NetLogo.
+ 
 
-[[Category:bcb420-2024]]
+# Contact Info
+My email address is **krutikadilip.joshi@mail.utoronto.ca**.
 
-{{CC-BY}}
+# Journal
+
+# License
+
+
+
