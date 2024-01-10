@@ -4,7 +4,7 @@
 
 ``docker pull risserlin/bcb420-base-image:winter2024-arm64``
 
-4. Changed directory so I can run the container in the appropriate location
+4. Changed directory in terminal so I can run the container in the appropriate location
 5. Ran the following command to run the container 
 
 ``docker run -e PASSWORD=**(replace with password)** -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024-arm64`` 
