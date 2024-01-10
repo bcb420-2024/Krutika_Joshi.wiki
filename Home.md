@@ -8,8 +8,9 @@ Hello! I'm Krutika, a fourth-year undergraduate student specializing in Bioinfor
 My email address is **krutikadilip.joshi@mail.utoronto.ca**.
 
 # Journal
+A place to put all my journal entries.
+1. [Super great journal page](https://google.ca/)
 
 # License
 This work is licensed under [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1) 
-
 
