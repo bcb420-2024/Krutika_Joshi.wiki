@@ -11,6 +11,7 @@ My email address is **krutikadilip.joshi@mail.utoronto.ca**.
 A place to put all my journal entries.
 1. [Setting up student wiki-page](https://github.com/bcb420-2024/Krutika_Joshi/wiki/Setting-up-Student-Wiki-Page)
 2. [Setting up Docker](https://github.com/bcb420-2024/Krutika_Joshi/wiki/Setting-up-Docker)
+3. [Creating and Using my own Docker Image](https://github.com/bcb420-2024/Krutika_Joshi/wiki/Create-and-using-my-own-Docker-image)
 
 # License
 This work is licensed under [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1) 
