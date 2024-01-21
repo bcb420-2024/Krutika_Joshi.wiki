@@ -23,8 +23,14 @@
 * adds a data frame to an already existing data Frame 
 * df <- rbind(df, writeTheAdditionalDataFrame)
 
-7. unique
+7. **unique**
 * returns the unique values in the column 
 * unique(colName)
 
-8.
+8. **gsub**
+* varnameNew <- gsub("[^A-Za-z]", "", varname)
+* "[^A-Za-z] means what should be substituted 
+* varname is which variable needs to be substituted 
+* varnameNew is the name of the new variable where we are storing the substituted value 
+
+9.
