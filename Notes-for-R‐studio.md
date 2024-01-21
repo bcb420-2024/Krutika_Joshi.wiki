@@ -23,4 +23,8 @@
 * adds a data frame to an already existing data Frame 
 * df <- rbind(df, writeTheAdditionalDataFrame)
 
-7. 
+7. unique
+* returns the unique values in the column 
+* unique(colName)
+
+8.
