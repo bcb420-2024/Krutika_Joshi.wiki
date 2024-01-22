@@ -33,4 +33,8 @@
 * varname is which variable needs to be substituted 
 * varnameNew is the name of the new variable where we are storing the substituted value 
 
-9.
+# RegEx:
+<img width="1188" alt="Screenshot 2024-01-22 at 6 40 44 PM" src="https://github.com/bcb420-2024/Krutika_Joshi/assets/86256411/3597fb24-70df-472c-97da-5370abaa03a3">
+
+
+
