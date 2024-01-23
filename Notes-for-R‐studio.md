@@ -38,4 +38,7 @@
 
 [Taken from ](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
 
+Cleaning R-History:
+- Open terminal
+- rm .Rhistory
 
