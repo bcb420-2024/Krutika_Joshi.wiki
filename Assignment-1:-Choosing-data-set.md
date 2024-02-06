@@ -21,3 +21,6 @@ Preclinical efficacy of azacitidine and venetoclax for infant KMT2A-rearranged A
 5.) Once I found a paper that fits all the criteria posted under Assignment one and fits my interest, I posted the link to the student wiki page. 
 
 6.) Asked for Professor Isserlin's approval.
+
+# Why did I choose this data set:
+I have been interested in research for leukemia for a couple of years now, but I never got the chance to delve deeper into this topic. This data-set will give me the opportunity to read/learn more about cancer biology. In addition, this data set will allow me to apply my technical skillset practically instead of theoretically which I can then use in my grad school.
