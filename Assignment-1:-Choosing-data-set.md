@@ -1,10 +1,8 @@
-Selected data set: [GSE212591](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE212591)
 # About the publication/data-set:
-[GSE212592](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE212592)
+[GSE212591](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE212592)
 Preclinical efficacy of azacitidine and venetoclax for infant KMT2A-rearranged ALL reveals a new therapeutic strategy
 
 # Steps on How I choose my data set:
-
 1.) I watched the videos Professor Isserlin posted in week 3 to understand how I can filter through [GEO(Gene Expression Omnibus)](https://www.ncbi.nlm.nih.gov/geo/).
 2.) Followed those steps mentioned in the video and ensured that the papers were filtered so that:
 * The data set contained information for **Homo sapiens**
