@@ -15,6 +15,7 @@ A place to put all my journal entries.
 4. [Notes for R Quiz](https://github.com/bcb420-2024/Krutika_Joshi/wiki/Notes-for-R%E2%80%90studio)
 5. [Assignment-1: Choosing data set](https://github.com/bcb420-2024/Krutika_Joshi/wiki/Assignment-1:-Choosing-data-set#steps-on-how-i-choose-my-data-set)
 6. [Assignment-1: Cleaning Data set](https://github.com/bcb420-2024/Krutika_Joshi/wiki/Assignment-1:-Cleaning-data-set)
+7. [Assignment-1: Normalization ](https://github.com/bcb420-2024/Krutika_Joshi/wiki/Assignment-1:-Normalize-the-data-set)
 # License
 This work is licensed under [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1) 
 
