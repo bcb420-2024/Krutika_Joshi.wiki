@@ -16,6 +16,7 @@ A place to put all my journal entries.
 5. [Assignment-1: Choosing data set](https://github.com/bcb420-2024/Krutika_Joshi/wiki/Assignment-1:-Choosing-data-set#steps-on-how-i-choose-my-data-set)
 6. [Assignment-1: Cleaning Data set](https://github.com/bcb420-2024/Krutika_Joshi/wiki/Assignment-1:-Cleaning-data-set)
 7. [Assignment-1: Normalization ](https://github.com/bcb420-2024/Krutika_Joshi/wiki/Assignment-1:-Normalize-the-data-set)
+8. [Assignment-1: Analysis ](https://github.com/bcb420-2024/Krutika_Joshi/wiki/Assignment%E2%80%901:-Analysis)
 # License
 This work is licensed under [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1) 
 
