@@ -2,7 +2,7 @@
 Ensembl
 
 **What sort of data is it? What sort of information does it offer us?**
-- Ensemble is an open source gene annotation tool that focuses more on the protein-coding and non-coding genes, splice variants, cDNA, protein sequences, and non-coding RNAs. In addition to gene function and expression, Ensembl annotations contain data about gene regulation, variant effects, and phylogenetic relationships. The Ensembl database provides annotations on biological processes, molecular functions, and cellular components of genes, similar to the GO categorization.
+- Ensemble is an open source gene annotation tool that focuses more on the protein-coding and non-coding genes, splice variants, cDNA, protein sequences, and non-coding RNAs. In addition to gene function and expression, Ensembl annotations contain data about gene regulation, variant effects, and phylogenetic relationships. Ensembl annotation works similarly to the GO categorization where the databases provide annotations on biological processes, molecular functions, and cellular components of genes. 
 
 **When and where was it published? Was it published?**
 - Yes, [Ensembl](https://useast.ensembl.org/info/about/index.html#:~:text=Ensembl%20is%20based%20at%20the,city%20of%20Cambridge%2C%20United%20Kingdom.) was published. Ensembl was published in 1999 in the European Molecular Biology Laboratory's European Bioinformatics Institute which is located in United Kingdom. 
