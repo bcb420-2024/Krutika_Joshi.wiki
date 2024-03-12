@@ -6,3 +6,4 @@ Here are the issues I faced during the assignment.
 # Differential Gene Expression
 1. I was finding the best factors for the analysis but was unable to decide. So, as a solution, I created a visual using MDS for each factor in the data set and picked the independent variables based on the plots. 
 2. I had faced some issues during the running of the heat map. When I ran the heat map, I kept getting a weird error. When I searched up the error online, I was told its because I don't have certain permissions (which is typically faced by Mac users). So I used the [Online R-studio server](https://datatools.utoronto.ca) hosted by UofT and ran the heat map. 
+3. I had also realized that I loaded my normalized_data set wrong, I had forgotten to set gene names as the row names which caused a lot of issues when I reached the creation of heat map section. It was an easy fix as I just had to add the column names. 
