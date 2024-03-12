@@ -13,3 +13,8 @@ Here are the issues I faced during the [Assignment 2](https://github.com/bcb420-
 
 # Interpretation
 Did not have any difficulties in this section 
+
+# Running on docker
+Just used the command below and everything knit properly
+
+`docker run --rm -it -v "$(pwd)":/home/rstudio/projects --user rstudio risserlin/bcb420-base-image:winter2024-arm64 /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/A2/A2_JoshiKrutika.Rmd',output_file='/home/rstudio/projects/A2/A2_JoshiKrutika.html')" > processing_output_filename`
