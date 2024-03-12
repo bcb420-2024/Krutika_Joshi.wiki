@@ -1,4 +1,4 @@
-Here are the issues I faced during the assignment. 
+Here are the issues I faced during the [Assignment 2](https://github.com/bcb420-2024/Krutika_Joshi). 
 
 # Preliminary set up
 1. I had to copy some code from A1 to load the normalized data set. I had initially tried to use knit function to load the contents from A1 to A2, but I kept getting errors which I spent multiple hours trying to fix but I made no progress. As a temporary fix, I copied the important code from A1 into A2 and continued for the time being. 
