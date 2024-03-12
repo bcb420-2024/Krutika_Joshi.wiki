@@ -1,10 +1,8 @@
+Here are the issues I faced during the assignment. 
+
 # Preliminary set up
-1. First, I started with going over the lecture slides to instructions and lecture slides to understand and organize the assignment 
-2. Second, I started with going over A1 to refresh my memory and then wrote a brief introduction for A2. 
-3. I had to copy some code from A1 to load the normalized data set
-4. To determine the best factors for the analysis, I created a multiple MDS plot for all the variables present in the data set. 
-5. I created the MDS plot with the use of clode taught in previous class as well as the [R documentation](https://www.rdocumentation.org/packages/limma/versions/3.28.14/topics/plotMDS). 
-6. From the MDS plots, it was clear treatment and cell lines are the two factors that need to be considered for further studies 
+1. I had to copy some code from A1 to load the normalized data set. I had initially tried to use knit function to load the contents from A1 to A2, but I kept getting errors which I spent multiple hours trying to fix but I made no progress. As a temporary fix, I copied the important code from A1 into A2 and continued for the time being. 
 
 # Differential Gene Expression
-1.) 
+1. I was finding the best factors for the analysis but was unable to decide. So, as a solution, I created a visual using MDS for each factor in the data set and picked the independent variables based on the plots. 
+2. I had faced some issues during the running of the heat map. When I ran the heat map, I kept getting a weird error. When I searched up the error online, I was told its because I don't have certain permissions (which is typically faced by Mac users). So I used the [Online R-studio server](https://datatools.utoronto.ca) hosted by UofT and ran the heat map. 
