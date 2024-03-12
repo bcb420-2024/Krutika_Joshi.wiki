@@ -7,3 +7,7 @@ Here are the issues I faced during the assignment.
 1. I was finding the best factors for the analysis but was unable to decide. So, as a solution, I created a visual using MDS for each factor in the data set and picked the independent variables based on the plots. 
 2. I had faced some issues during the running of the heat map. When I ran the heat map, I kept getting a weird error. When I searched up the error online, I was told its because I don't have certain permissions (which is typically faced by Mac users). So I used the [Online R-studio server](https://datatools.utoronto.ca) hosted by UofT and ran the heat map. 
 3. I had also realized that I loaded my normalized data set wrong, I had forgotten to set gene names as the row names which caused a lot of issues when I reached the creation of heat map section. It was an easy fix as I just had to add the row names which was one line of code. The hardest part was hunting down the line where the normalization occurred.  
+
+# Thresholded over-representation analysis
+1. I wanted to run G:Profiler query from the markdown file instead of running it on the website but I was not sure what methods to use so I consulted [Online R-Documentation ](https://www.rdocumentation.org/packages/gprofiler2/versions/0.2.1/topics/gost) for usage of G:Profiler and followed the steps there to complete the query. 
+
