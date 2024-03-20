@@ -11,13 +11,13 @@ and gene set permutation set to 1000)
 
 ## 1. Question One
 ### **Maximum geneset size of 200**
-- Having a max gene set of 200 has multiple advantages such as GSEA prioritizing more biologically relevant gene sets. This occurs as large gene sets can contain functions that are diverse, which will make interpreting results difficult. Thus, decreasing the max geneses size allows to focus on relevant gene sets. It also allows GSEA to run faster. 
+- Having a max gene set of size 200 has multiple advantages such as GSEA prioritizing more biologically relevant gene sets. This occurs as large gene sets can contain functions that are diverse, which will make interpreting results difficult. Thus, decreasing the max geneset size allows to focus on relevant gene sets. In addition, it also allows GSEA to run faster thus saving time and resources. And lastly, this decreases the risk of false positive results. 
 
 ### **Minimum geneset size of 15**
-- e
+- Having a min gene set of size
 
 ### **Gene set permutation**
-- e
+- Gene set permutation allow for the correction of multiple hypothesis testing. Since we are testing multiple pathways simultaneously, it is important to correct for this as this will decrease the risk of false positive results.
 
 ## 2. Question Two
 ### **Mesenchymal sub type**
