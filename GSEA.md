@@ -11,13 +11,13 @@ and gene set permutation set to 1000)
 
 2. 
 **Mesenchymal sub type**
-- top gene set - 
-- pvalue - 
-- ES - 
-- NES -
-- FDR - 
-- genes - 
-- top gene - 
+- top gene set: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDBHALLMARK%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
+- pvalue: 0.0 
+- ES: 0.8653797
+- NES: 2.5404062
+- FDR: 0.0 
+- genes: 146
+- top gene - [FBN1](https://ensembl.org/Search/Results?q=FBN1)
 
 **Immunoreactive subtype**
 - top gene set - HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDBHALLMARK%HALLMARK_INTERFERON_ALPHA_RESPONSE
