@@ -1,4 +1,4 @@
-**Steps taken to perform GSEA using R**
+# **Steps taken to perform GSEA using R**
 1. Downloaded the ranks of mesenchymal and immunoreactive genes from [here](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
 2. Downloaded the genesets from [Bader lab](http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/). I used the gene set titled [Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_01_2024_symbol.gmt](http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_01_2024_symbol.gmt).
 3. Then I followed the steps noted to [run GSEA using R](https://risserlin.github.io/CBW_pathways_workshop_R_notebooks/run-gsea-from-within-r.html).
@@ -7,11 +7,20 @@
 6. Lastly, I ran GSEA using the required parameters from the Journal entry(i.e maximum geneset size of 200, minimum geneset size of 15
 and gene set permutation set to 1000)
 
-**Question/Answers:**
-1.
+# **Question/Answers:**
 
-2. 
-**Mesenchymal sub type**
+## 1. Question One
+### **Maximum geneset size of 200**
+- md
+
+### **Minimum geneset size of 15**
+- e
+
+### **Gene set permutation**
+- e
+
+## 2. Question Two
+### **Mesenchymal sub type**
 - top gene set: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDBHALLMARK%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
 - pvalue: 0.0 
 - ES: 0.8653797
@@ -20,7 +29,7 @@ and gene set permutation set to 1000)
 - genes: 146
 - top gene: [FBN1](https://ensembl.org/Search/Results?q=FBN1)
 
-**Immunoreactive subtype**
+### **Immunoreactive subtype**
 - top gene set - HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDBHALLMARK%HALLMARK_INTERFERON_ALPHA_RESPONSE
 - pvalue: 0.0
 - ES: -0.8557666
