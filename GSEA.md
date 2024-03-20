@@ -7,3 +7,24 @@
 6. Lastly, I ran GSEA using the required parameters from the Journal entry(i.e maximum geneset size of 200, minimum geneset size of 15
 and gene set permutation set to 1000)
 
+**Question/Answers:**
+
+2. 
+**Mesenchymal sub type**
+- top gene set - 
+- pvalue - 
+- ES - 
+- NES -
+- FDR - 
+- genes - 
+- top gene - 
+
+**Immunoreactive subtype**
+- top gene set - HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDBHALLMARK%HALLMARK_INTERFERON_ALPHA_RESPONSE
+- pvalue: 0.0
+- ES: -0.8557666
+- NES: -2.903968
+- FDR: 0.0
+- genes: 79 
+- top gene: [PROCR](https://ensembl.org/Search/Results?q=PROCR)
+
