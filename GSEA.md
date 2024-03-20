@@ -8,6 +8,7 @@
 and gene set permutation set to 1000)
 
 **Question/Answers:**
+1.
 
 2. 
 **Mesenchymal sub type**
@@ -17,7 +18,7 @@ and gene set permutation set to 1000)
 - NES: 2.5404062
 - FDR: 0.0 
 - genes: 146
-- top gene - [FBN1](https://ensembl.org/Search/Results?q=FBN1)
+- top gene: [FBN1](https://ensembl.org/Search/Results?q=FBN1)
 
 **Immunoreactive subtype**
 - top gene set - HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDBHALLMARK%HALLMARK_INTERFERON_ALPHA_RESPONSE
