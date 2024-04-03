@@ -22,7 +22,7 @@ A place to put all my journal entries.
 11. [G:Profiler](https://github.com/bcb420-2024/Krutika_Joshi/wiki/G:Profiler)
 12. [Assignment-2](https://github.com/bcb420-2024/Krutika_Joshi/wiki/Assignment-2)
 13. [GSEA](https://github.com/bcb420-2024/Krutika_Joshi/wiki/GSEA)
-14. [Assignment-3: https://github.com/bcb420-2024/Krutika_Joshi/wiki/Assignment-3]
+14. [Assignment-3:](https://github.com/bcb420-2024/Krutika_Joshi/wiki/Assignment-3)
 # License
 This work is licensed under [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1) 
 
