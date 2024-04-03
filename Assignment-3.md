@@ -8,4 +8,10 @@ Difficulties I faced during A3
 - I also used stack over flow to learned how to used `rebase` to fix the error
 
 # Non-thresholded Gene set Enrichment Analysis
-- Luckily because I 
+- Since I had practiced using GSEA from the Journal entry, I knew how to run this section of the lab 
+
+# Visualize your Gene set Enrichment Analysis in Cytoscape
+- I was initially confused on how I can add the .jar extensions to Cytoscape, but after watching a couple of YouTube videos I figured out we need to click on app section to add the extension 
+- Running Cytoscape was simple once I watched lecture videos to follow along 
+
+# 
