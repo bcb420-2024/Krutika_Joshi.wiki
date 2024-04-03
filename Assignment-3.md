@@ -8,7 +8,7 @@ Difficulties I faced during A3
 - I also used stack over flow to learned how to used `rebase` to fix the error
 
 ## Non-thresholded Gene set Enrichment Analysis
-- I forgot to set the `run_gsea` variable to be false after running it once which cause knitting to take a lot of time. In addition it caused errors while running the heat map since 2 GSEA preRanked files were created. It was an easy fix, just needed to change `run_gsea` to FALSE. But this took me quiet some time to find. 
+- I forgot to set the `run_gsea` variable to be false after running it once which cause knitting to take a lot of time. In addition it caused errors while running the heat map since 2 GSEA preRanked files were created. It was an easy fix, just needed to change `run_gsea` to FALSE. But this error took me quiet some time to figure out. 
 - Aside from that, since I had practiced using GSEA from the Journal entry, I knew how to run this section of the lab 
 
 ## Visualize your Gene set Enrichment Analysis in Cytoscape
