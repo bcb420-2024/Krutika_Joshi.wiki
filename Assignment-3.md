@@ -21,3 +21,9 @@ Difficulties I faced during A3
 `Error in getFromNamespace(device_info[3], ns = device_info[2])(temp_image) : `
   `unable to open /var/folders/9z/zh34x7t13dxgy_1w3pn8zkmw0000gn/T//RtmpgitZkD/.heatmap_body_455ed3f7aff9d8d0c92266c9de67e33f_1_13325d0e4c56.png `
 
+## Knitting 
+- I had used the child method to load pervious assignments into A3:
+
+` ```{r child = '../A2/A2_JoshiKrutika.Rmd'}
+``` `
+- When knitting I got an error saying "setup" already exists. I later realized the error stemmed from called two r-chunks the same on A2 and A3(it was when I was loading the packages). 
